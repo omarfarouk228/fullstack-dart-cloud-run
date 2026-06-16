@@ -1,0 +1,10 @@
+name: fullstack_dart_cloud_run
+publish_to: none
+
+environment:
+  sdk: ^3.11.4
+
+workspace:
+  - packages/shared_models
+  - packages/backend
+  - packages/frontend
